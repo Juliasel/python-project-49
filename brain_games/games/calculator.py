@@ -1,13 +1,13 @@
 import random
 
-MIN_EVEN = 1
-MAX_EVEN = 100
+MIN_CALC = 1
+MAX_CALC = 100
 
 
 def calc_example():
         
-    number1 = random.randint(MIN_EVEN, MAX_EVEN)
-    number2 = random.randint(MIN_EVEN, MAX_EVEN)
+    number1 = random.randint(MIN_CALC, MAX_CALC)
+    number2 = random.randint(MIN_CALC, MAX_CALC)
     operations = random.choice(['+', '-', '*'])
 
     question = f'Question: {number1} {operations} {number2}'

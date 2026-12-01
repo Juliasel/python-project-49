@@ -1,12 +1,12 @@
 import random
 
-MIN_EVEN = 1
-MAX_EVEN = 100
+MIN_GCD = 1
+MAX_GCD = 100
+
 
 def find_gcd():
-
-    number1 = random.randint(MIN_EVEN, MAX_EVEN)
-    number2 = random.randint(MIN_EVEN, MAX_EVEN)
+    number1 = random.randint(MIN_GCD, MAX_GCD)
+    number2 = random.randint(MIN_GCD, MAX_GCD)
 
     question = f'Question: {number1} {number2}'
 
