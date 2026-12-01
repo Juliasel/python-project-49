@@ -20,7 +20,7 @@ def show_wrong_user(user_answer, correct_answer, name):
         f'"{user_answer}" is wrong answer ;(.'
         f'Correct answer was "{correct_answer}".'
     )
-    print(f"Let's try again, {name}")
+    print(f"Let's try again, {name}!")
 
 
 def congrat(name):
