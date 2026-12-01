@@ -13,7 +13,8 @@ def is_prime():
     if number < 2:
         correct_answer = 'no'
         return question, correct_answer
-
+    
+    correct_answer = 'yes'
     for divisor in range(2, int(math.sqrt(number)) + 1):
         if number % divisor == 0:
             correct_answer = 'no'
