@@ -14,10 +14,9 @@ def is_prime():
         correct_answer = 'no'
         return question, correct_answer
 
-    for divisor in range(2, int(math.sqrt(number))):
+    for divisor in range(2, int(math.sqrt(number)) + 1):
         if number % divisor == 0:
             correct_answer = 'no'
             return question, correct_answer
-        else:
-            correct_answer = 'yes'
+
     return question, correct_answer
